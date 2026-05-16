@@ -1,0 +1,141 @@
+/* ==============================================
+   HEADER PRINCIPAL - LUXURY EDITION
+   ============================================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  
+  /* Transparência inicial limpa (sem linhas cortando o design) */
+  background-color: transparent !important; 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  
+  /* Fixado absoluto para flutuar sobre o Hero 3D */
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  box-sizing: border-box;
+
+  /* Transição cinematográfica (ultra suave) */
+  transition: background-color 0.6s cubic-bezier(0.16, 1, 0.3, 1), 
+              backdrop-filter 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Efeito Hover: Sofisticação com Blur de Vidro e Tom Sóbrio */
+.header:hover {
+  background-color: rgba(26, 32, 44, 0.85) !important; /* Grafite profundo translúcido */
+  backdrop-filter: blur(20px); /* Efeito vidro fosco refinado */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Passar o mouse no header muda a cor dos textos internos para contraste */
+.header:hover .logo-text,
+.header:hover .nav-item {
+  color: #ffffff;
+}
+
+/* ==============================================
+   IDENTIDADE VISUAL (LOGO ARCHITECTURE)
+   ============================================= */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  color: #ffffff; /* Ícone branco para fincar no fundo escuro/hero */
+  transition: transform 0.4s ease;
+}
+
+.logo-container:hover .logo-icon {
+  transform: rotate(45px) scale(1.05); /* Micro-interação sutil */
+}
+
+.logo-text {
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-transform: uppercase; /* Logos de luxo adoram caixa alta */
+  letter-spacing: 2px;       /* Espaçamento elegante entre letras */
+  color: #ffffff;            /* Inicialmente branco para contrastar com as fotos do Hero */
+  transition: color 0.4s ease;
+}
+
+/* ==============================================
+   LINKS DE NAVEGAÇÃO (MINIMALIST)
+   ============================================== */
+.nav-links {
+  display: none;
+  gap: 3rem; /* Mais espaço entre os itens */
+}
+
+.nav-item {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.7); /* Opacidade traz elegância */
+  font-weight: 400;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Linha minimalista que surge embaixo do link no hover */
+.nav-item::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -4px;
+  left: 0;
+  background-color: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #ffffff !important;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+/* ==============================================
+   BOTÃO DE CHAMADA (ALTA MAQUINARIA / CONSULTORIA)
+   ============================================== */
+.btn-header {
+  background-color: #ffffff; /* Botão branco puro contrasta em tudo */
+  color: #111827;
+  border: 1px solid #ffffff;
+  padding: 0.6rem 1.5rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 0px; /* Bordas retas transmitem solidez e arquitetura premium */
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-header:hover {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* ==============================================
+   MEDIA QUERY - DESKTOP EXPERIENSE
+   ============================================== */
+@media (min-width: 768px) {
+  .header {
+    padding: 2rem 5rem; /* Margens generosas nas laterais (Padrão Apple/Rolex) */
+  }
+
+  .nav-links {
+    display: flex;
+  }
+}

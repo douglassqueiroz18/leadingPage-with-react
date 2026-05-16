@@ -1,0 +1,188 @@
+/* ==========================================================================
+   VITRINE CONTAINER (Espaçamentos Teatrais)
+   ========================================================================== */
+.vitrine-section {
+  padding: 5rem 1.5rem;
+  width: 100%;
+  max-width: 1400px; /* Alinhamento estrito */
+  margin: 0 auto;
+  box-sizing: border-box;
+  background-color: #f9fafb;
+}
+
+/* Cabeçalho Magnético */
+.vitrine-header {
+  margin-bottom: 5rem;
+  text-align: left;
+}
+
+.vitrine-header span {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #8a8a93;
+  letter-spacing: 6px; /* Ritmo visual estendido */
+  display: block;
+  margin-bottom: 0.8rem;
+  font-weight: 400;
+}
+
+.vitrine-header h2 {
+  font-size: 2.2rem;
+  font-weight: 200; /* Linhas finas exalam sofisticação */
+  color: #111111;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+
+/* ==========================================================================
+   GRID DE OBRA DE ARTE (Arquitetura de Espaço Livre)
+   ========================================================================== */
+.produtos-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 5rem; /* Margem enorme para as peças não competirem entre si */
+}
+
+/* ==========================================================================
+   PRODUCT CARD (Interação Cinema)
+   ========================================================================== */
+.produto-card {
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Container da Imagem com Controle de Excesso */
+.produto-img-wrapper {
+  overflow: hidden;
+  background-color: #f4f4f5;
+  margin-bottom: 1.8rem;
+  position: relative;
+}
+
+/* Efeito de Zoom Lento ao passar o Mouse */
+.produto-img-wrapper img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1); /* Assustadoramente suave */
+}
+
+.produto-card:hover .produto-img-wrapper img {
+  transform: scale(1.05); /* Micro zoom refinado */
+}
+
+/* Película Negra de Galeria (Surge no Hover) */
+.gallery-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(11, 11, 12, 0.2); /* Sutil escurecimento */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 2;
+}
+
+.view-details-text {
+  color: #fff;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 6px;
+  transform: translateY(10px);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Ativação dos Efeitos Visuais no Card Hover */
+.produto-card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.produto-card:hover .view-details-text {
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   TIPOGRAFIA & VALORES (Finanças Elegantes)
+   ========================================================================== */
+.produto-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.produto-categoria {
+  font-size: 0.65rem;
+  color: #8a8a93;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+.produto-nome {
+  font-size: 1.35rem;
+  font-weight: 300;
+  color: #111111;
+  margin: 0;
+  letter-spacing: -0.01em;
+  transition: color 0.3s ease;
+}
+
+/* Nome ganha um tom acinzentado chique no hover para destacar a imagem */
+.produto-card:hover .produto-nome {
+  color: #696974;
+}
+
+/* Estrutura de Preço Inteligente */
+.price-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 0.3rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+  padding-top: 0.6rem;
+}
+
+.produto-preco {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #111111;
+  margin: 0;
+  font-family: serif; /* Dá um ar clássico e atemporal ao valor financeiro */
+}
+
+.investment-tag {
+  font-size: 0.65rem;
+  color: #a1a1aa;
+  font-style: italic;
+}
+
+/* ==========================================================================
+   MEDIA QUERIES (Layout Desktop Impecável)
+   ========================================================================== */
+@media (min-width: 768px) {
+  .vitrine-section {
+    padding: 10rem 4rem; /* Margens monumentais nas laterais */
+  }
+
+  .vitrine-header {
+    margin-bottom: 6rem;
+  }
+
+  .vitrine-header h2 {
+    font-size: 3rem;
+  }
+
+  .produtos-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3.5rem; /* Alinhamento espaçado */
+  }
+
+  .produto-img-wrapper img {
+    height: 520px; /* Fotos verticais que lembram catálogos físicos impressos em Milão */
+  }
+}
