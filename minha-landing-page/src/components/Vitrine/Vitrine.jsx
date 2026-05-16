@@ -81,4 +81,4 @@ export default function Vitrine() {
       </div>
     </section>
   )
-}
+} 
